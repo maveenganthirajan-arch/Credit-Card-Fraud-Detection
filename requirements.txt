@@ -1,9 +1,0 @@
-# Keep these versions aligned with the environment used to create fraud_model.joblib.
-# Python version is pinned separately in runtime.txt.
-streamlit==1.41.1
-pandas==2.2.3
-numpy==1.26.4
-scipy==1.13.1
-scikit-learn==1.5.2
-joblib==1.4.2
-contourpy==1.3.1
