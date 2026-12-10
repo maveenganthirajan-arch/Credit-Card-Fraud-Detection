@@ -1,0 +1,7 @@
+[server]
+headless = true
+# Free hosts have little memory. 50 MB is roughly 90,000 transactions; raise it if your host allows.
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
